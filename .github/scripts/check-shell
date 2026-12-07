@@ -14,8 +14,8 @@
 set -euo pipefail
 
 # renovate: docker koalaman/shellcheck
-version=v0.11.0
-digest=sha256:61862eba1fcf09a484ebcc6feea46f1782532571a34ed51fedf90dd25f925a8d
+version=v0.12.0
+digest=sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149
 
 if ! command -v docker >/dev/null; then
   echo "::error::docker is required to run the pinned shellcheck."
