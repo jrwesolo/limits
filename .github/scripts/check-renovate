@@ -17,8 +17,8 @@
 set -euo pipefail
 
 # renovate: docker ghcr.io/renovatebot/renovate
-version=45.17.1
-digest=sha256:036709d766e66f91e64e20dceea946bcdfc80db3236c19efadaa3ff4cfb40194
+version=45.35.1
+digest=sha256:7cab7df70e4161ebee00541cd1d6fc428412b803b5a30e8f8a1a57cefa3bc067
 
 if ! command -v docker >/dev/null; then
   echo "::error::docker is required to run the pinned Renovate."
